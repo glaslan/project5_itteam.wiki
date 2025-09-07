@@ -9,6 +9,3 @@ This command will ask you to add an optional password to your private key file. 
 
 # SSHing into the Server
 To SSH into the server, you first need to generate a key pair and give the public key to an active server admin. Once your key has been added to the server, you can SSH into it using `ssh -i /path/to/private/key yourUsername@serverIP`.
-
-> [!NOTE] Dev Server Access
-> Devs hopefully won't need to access the server directly. If you are granted access to the server, then you will be given a custom user account that will have your first name as the username.
