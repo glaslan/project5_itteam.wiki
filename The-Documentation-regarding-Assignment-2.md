@@ -18,6 +18,7 @@ They provide a route to record transactions and view them. As work is underway t
 -	Update those logs in the Database.
 -	Generating Reports of the Logs Recorded.
 -	Create a Budget so that if a Team tries to make a transaction that goes over budget, it gets denied.
+
 **IT Team Requirements:**
 -	Create Webhooks to pull the containers used by the other teams.
 -	Use Jenkins to manage the Webhooks.
