@@ -13,12 +13,12 @@ The Server currently uses Jenkins to host the webhooks, which will pull the team
 They provide a route to record transactions and view them. As work is underway to create a budget, if the teams attempt to purchase items over budget, they will not be allowed to do so. Currently, all aspects related to the database are in pseudo-code until they can set up database integration.
 
 ## A combined list of requirements across your two teams.
-Transactions Requirements:
+**Transactions Requirements:**
 -	Create Logs of Any Transactions within the System.
 -	Update those logs in the Database.
 -	Generating Reports of the Logs Recorded.
 -	Create a Budget so that if a Team tries to make a transaction that goes over budget, it gets denied.
-IT Team Requirements:
+**IT Team Requirements:**
 -	Create Webhooks to pull the containers used by the other teams.
 -	Use Jenkins to manage the Webhooks.
 -	Integrate the different modules into the Server as they are pulled.
