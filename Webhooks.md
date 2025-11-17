@@ -16,7 +16,7 @@ Next, configure the Webhook:
 
 It should look something like this:
 
-<img width="1074" height="904" alt="config2" src="https://github.com/user-attachments/assets/b4cb32ea-6410-4acd-99c8-9358257d9e98" />
+<img width="1441" height="949" alt="image" src="https://github.com/user-attachments/assets/3b351b68-638e-430e-bdd0-c21a85608fa7" />
 
 The Webhook should be flowing now. You can make a change to your 'prod' branch of the repository, ask for the IT team to confirm that the changes are reflected on the server.
  
